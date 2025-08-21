@@ -1,0 +1,118 @@
+@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;800;900&display=swap);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  transition: 0.3s;
+}
+.container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  background-color: #8181e4;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  justify-content: center;
+}
+.container button {
+  width: 170px;
+  height: 51px;
+  font-size: 21px;
+  border: none;
+  letter-spacing: 2px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.container button:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+}
+.container button:active {
+  scale: 0.98;
+}
+.container button:nth-child(1) {
+  background-color: green;
+  color: white;
+  font-size: 24px;
+}
+.absolute {
+  height: 40px !important;
+  width: 110px !important;
+  padding: 9px 15px !important;
+  font-size: 20px !important;
+  cursor: pointer !important;
+  letter-spacing: 1.5px !important;
+  font-weight: 600 !important;
+  background-color: #4f46e5 !important;
+  border: none !important;
+  color: white !important;
+  position: absolute !important;
+  left: 100px !important;
+  top: 43px !important;
+  border-radius: 5px !important;
+}
+.absolute:hover {
+  color: white !important;
+  background-color: #3730a3 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Responsiv Section */
+
+@media (max-width: 480px) {
+  .container {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    background-color: #8181e4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+  }
+  .container button {
+    width: 370px;
+    height: 56px;
+    font-size: 21px;
+    border: none;
+    letter-spacing: 2.5px;
+    border-radius: 25px;
+    font-weight: 540;
+    cursor: pointer;
+  }
+  .container button:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+  }
+  .container button:active {
+    scale: 0.98;
+  }
+  .container button:nth-child(1) {
+    background-color: green;
+    color: white;
+    font-size: 24px;
+  }
+  .absolute {
+    height: 45px !important;
+    width: 130px !important;
+    padding: 9px 15px !important;
+    font-size: 21px !important;
+    cursor: pointer !important;
+    letter-spacing: 1.8px !important;
+    font-weight: 600 !important;
+    background-color: #4f46e5 !important;
+    border: none !important;
+    color: white !important;
+    position: absolute !important;
+    left: 175px !important;
+    top: 463px !important;
+    border-radius: 5px !important;
+  }
+  .absolute:hover {
+    color: white !important;
+    background-color: #3730a3 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25) !important;
+  }
+}

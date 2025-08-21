@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <!-- Favicon Section -->
+    <link rel="shortcut icon" href="https://i.pinimg.com/564x/6b/0b/fb/6b0bfb5428b948818a632fb1e6f1ec40.jpg">
+    <link rel="stylesheet" href="./css/admin.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Yangi test qo'shish</h1>
+            <form>
+                <label>
+                    <span>Test savolini kiriting:</span>
+                    <input required class="request" type="text" placeholder="Savol kiriting">
+                </label>
+                <label>
+                    <p class="variantOne">A)</p>
+                    <p class="variantTwo">B)</p>
+                    <p class="variantThree">C)</p>
+                    <span>Variantlar:</span>
+                    <input required class="variant variantA" type="text" placeholder="javob">
+                    <input required class="variant variantB" type="text" placeholder="javob">
+                    <input required class="variant variantC" type="text" placeholder="javob">
+                </label>
+                <label>
+                    <span>Tog'ri javobni belgilang:</span>
+                    <select class="trueSavol">
+                        <option>A) variant</option>
+                        <option>B) variant</option>
+                        <option>C) variant</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Qiyinlik darajasini tanglang:</span>
+                    <select class="category">
+                        <option>Oson</option>
+                        <option>O'rtacha</option>
+                        <option>Qiyin</option>
+                    </select>
+                </label>
+                <button type="submit" class="saved">Testni qo'shish</button>
+            </form>
+        </div>
+        <a href="./index.html"><button>Orqaga</button></a>
+    </div>
+    <!-- JS file link -->
+    <script src="./js/admin.js"></script>
+    <script src="./js/oson.js"></script>
+    <script src="./js/ortacha.js"></script>
+    <script src="./js/qiyin.js"></script>
+</body>
+</html>
